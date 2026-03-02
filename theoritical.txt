@@ -1,0 +1,11 @@
+Event Loop: A loop that offloads I/O operations to the system kernel, allowing Node to handle multiple operations without blocking.
+
+Libuv: A multi-platform C library that provides support for asynchronous I/O and the thread pool.
+
+Async Handling: Node uses the Callback queue, Promises, and async/await to handle tasks in the background.
+
+Stack vs Queue vs Loop: The Call Stack executes synchronous code; the Event Queue holds callbacks; the Event Loop pushes items from the Queue to the Stack when the stack is empty.
+
+Thread Pool: A set of worker threads used for heavy CPU tasks. Default size is 4, adjusted via process.env.UV_THREADPOOL_SIZE.
+
+Blocking/Non-blocking: Blocking stops execution until I/O finishes. Non-blocking initiates I/O and continues execution immediately, using callbacks to notify when done.
